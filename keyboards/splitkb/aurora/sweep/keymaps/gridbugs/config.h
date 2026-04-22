@@ -33,4 +33,4 @@
 #    define MOUSEKEY_WHEEL_TIME_TO_MAX 100
 #endif
 
-#define TAPPING_TERM 150
+#define TAPPING_TERM 200
